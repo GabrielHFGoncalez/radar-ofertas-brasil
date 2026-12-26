@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "last_updated": "2026-12-26T03:46:08.237871+00:00",
+  "last_updated": "2026-12-26T12:05:03.237075+00:00",
   "total_deals": 62,
   "categories": [
     "Notebooks & Laptops",
@@ -21,7 +21,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1578116379&channel=86&index=1&experiencevariant=cro-12-2&searchterm=notebook",
       "image_url": "https://image.zst.com.br/C69A4B579DC9B3F68606DA511EA2DF50_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:05.265045+00:00"
+      "updated_at": "2026-12-26T12:04:59.806887+00:00"
     },
     {
       "id": "notebook_2",
@@ -33,7 +33,7 @@
       "url": "https://www.buscape.com.br/notebook/notebook-samsung-book-np750xgj-kg3br-intel-core-i5-1335u-15-6-8gb-ssd-512-gb-windows-11?_lc=88&experiencevariant=cro-12-2&searchterm=notebook",
       "image_url": "https://image.zst.com.br/CD2E5713B4E6DE5E0D2CFA889FF107C4_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.265128+00:00"
+      "updated_at": "2026-12-26T12:04:59.806992+00:00"
     },
     {
       "id": "notebook_3",
@@ -45,7 +45,7 @@
       "url": "https://www.buscape.com.br/notebook/notebook-acer-aspire-go-ag15-71p-747n-intel-core-i7-13620h-15-6-16gb-ssd-512-gb-linux?_lc=88&experiencevariant=cro-12-2&searchterm=notebook",
       "image_url": "https://image.zst.com.br/4815903EBDECA49AB270CE071205F694_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:05.265190+00:00"
+      "updated_at": "2026-12-26T12:04:59.807060+00:00"
     },
     {
       "id": "notebook_4",
@@ -57,7 +57,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1579403341&channel=86&index=3&experiencevariant=cro-12-2&searchterm=notebook",
       "image_url": "https://image.zst.com.br/9A027204D43421266993741E04076237_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:05.265241+00:00"
+      "updated_at": "2026-12-26T12:04:59.807119+00:00"
     },
     {
       "id": "notebook_5",
@@ -69,22 +69,10 @@
       "url": "https://www.buscape.com.br/notebook/notebook-asus-vivobook-15-m1502ya-nj612-amd-ryzen-7-5825u-15-16gb-ssd-512-gb-linux?_lc=88&experiencevariant=cro-12-2&searchterm=notebook",
       "image_url": "https://image.zst.com.br/2F89B90FD985F53E5C2D2FBB035F565C_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.265296+00:00"
+      "updated_at": "2026-12-26T12:04:59.807181+00:00"
     },
     {
       "id": "notebook_6",
-      "category": "Notebooks & Laptops",
-      "category_slug": "notebook",
-      "title": "Notebook Lenovo IdeaPad Slim 3i Intel Core i5 13420H 15,3\" 8GB SSD 512GB Windows 11 83NS0002BR",
-      "price_str": "R$ 3.999,00",
-      "price": 3999.0,
-      "url": "https://www.buscape.com.br/notebook/notebook-lenovo-ideapad-83ns0002br-intel-core-i5-13420h-15-8gb-ssd-512-gb-windows-11?_lc=88&experiencevariant=cro-12-2&searchterm=notebook",
-      "image_url": "https://image.zst.com.br/468E1701C723B130461500B44D5A68C4_235_235.jpg",
-      "rating": "",
-      "updated_at": "2026-12-26T03:46:05.265401+00:00"
-    },
-    {
-      "id": "notebook_7",
       "category": "Notebooks & Laptops",
       "category_slug": "notebook",
       "title": "Notebook Lenovo Lenovo V14 G4 AMD Ryzen 5 7520U 8GB 256GB SSD Windows 11-83GE0008BR Preto",
@@ -93,7 +81,19 @@
       "url": "https://www.buscape.com.br/notebook/notebook-lenovo-lenovo-v14-g4-amd-ryzen-5-7520u-8gb-256gb-ssd-windows-11-83ge0008br-preto?_lc=88&experiencevariant=cro-12-2&searchterm=notebook",
       "image_url": "https://image.zst.com.br/6801A99F8CEBC4AA5EC74419338CC316_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.265451+00:00"
+      "updated_at": "2026-12-26T12:04:59.807240+00:00"
+    },
+    {
+      "id": "notebook_7",
+      "category": "Notebooks & Laptops",
+      "category_slug": "notebook",
+      "title": "Notebook Lenovo IdeaPad Slim 3i Intel Core i5 13420H 15,3\" 8GB SSD 512GB Windows 11 83NS0002BR",
+      "price_str": "R$ 3.999,00",
+      "price": 3999.0,
+      "url": "https://www.buscape.com.br/notebook/notebook-lenovo-ideapad-83ns0002br-intel-core-i5-13420h-15-8gb-ssd-512-gb-windows-11?_lc=88&experiencevariant=cro-12-2&searchterm=notebook",
+      "image_url": "https://image.zst.com.br/468E1701C723B130461500B44D5A68C4_235_235.jpg",
+      "rating": "",
+      "updated_at": "2026-12-26T12:04:59.807296+00:00"
     },
     {
       "id": "notebook_8",
@@ -102,10 +102,10 @@
       "title": "Notebook Samsung Galaxy Book4 Intel Core 5-120U, Windows 11 Home, 8GB, 512GB SSD, Iris Xe, 15.6\" Full HD LED, 1.55kg*",
       "price_str": "R$ 4.149,00",
       "price": 4149.0,
-      "url": "https://www.buscape.com.br/lead?oid=1580913048&channel=86&index=3&experiencevariant=cro-12-2&searchterm=notebook",
+      "url": "https://www.buscape.com.br/lead?oid=1580913048&channel=86&index=2&experiencevariant=cro-12-2&searchterm=notebook",
       "image_url": "https://image.zst.com.br/B37ED20EAC5AD3E362F0D3D0BEC0DF1C_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:05.265499+00:00"
+      "updated_at": "2026-12-26T12:04:59.807351+00:00"
     },
     {
       "id": "smartphone_1",
@@ -117,7 +117,7 @@
       "url": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/06712B43C4EE4498CE5588407E7C570A_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.675623+00:00"
+      "updated_at": "2026-12-26T12:05:00.345009+00:00"
     },
     {
       "id": "smartphone_2",
@@ -129,7 +129,7 @@
       "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-a17-256gb-8-gb?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/EE3EBDF8096339C3719B6710D8251CBB_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.675688+00:00"
+      "updated_at": "2026-12-26T12:05:00.345089+00:00"
     },
     {
       "id": "smartphone_3",
@@ -141,7 +141,7 @@
       "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/F2BFFCB8E0B05DE433F1C8A91D444766_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.675799+00:00"
+      "updated_at": "2026-12-26T12:05:00.345222+00:00"
     },
     {
       "id": "smartphone_4",
@@ -153,7 +153,7 @@
       "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-a07-4g-128gb-4-gb?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/5632E65AA9C560746B89256DF1FA947A_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.675850+00:00"
+      "updated_at": "2026-12-26T12:05:00.345284+00:00"
     },
     {
       "id": "smartphone_5",
@@ -165,7 +165,7 @@
       "url": "https://www.buscape.com.br/celular/celular-xiaomi-pocophone-poco-x7-256gb-8-gb?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/47506C71C3B374E7647EF1F46A7FCFE3_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.675900+00:00"
+      "updated_at": "2026-12-26T12:05:00.345344+00:00"
     },
     {
       "id": "smartphone_6",
@@ -177,7 +177,7 @@
       "url": "https://www.buscape.com.br/celular/celular-samsung-a57-128gb-8-gb?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/B1C370DD816FA77E0CCCF60945D0E742_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:05.675958+00:00"
+      "updated_at": "2026-12-26T12:05:00.345419+00:00"
     },
     {
       "id": "smartphone_7",
@@ -189,7 +189,7 @@
       "url": "https://www.buscape.com.br/celular/smartphone-apple-iphone-15-128gb-camera-dupla?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/92551B396608177B739A9540DB105E70_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.676014+00:00"
+      "updated_at": "2026-12-26T12:05:00.345482+00:00"
     },
     {
       "id": "smartphone_8",
@@ -201,7 +201,7 @@
       "url": "https://www.buscape.com.br/celular/celular-samsung-a57-256gb-8-gb?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/C0844321E920A5B105F2CC9D0DE30C83_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:05.676071+00:00"
+      "updated_at": "2026-12-26T12:05:00.345547+00:00"
     },
     {
       "id": "smartphone_9",
@@ -213,7 +213,7 @@
       "url": "https://www.buscape.com.br/celular/smartphone-apple-iphone-16-128gb-camera-dupla?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/F18C795A310B453BCC5FB0565854FEA9_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.676122+00:00"
+      "updated_at": "2026-12-26T12:05:00.345610+00:00"
     },
     {
       "id": "smartphone_10",
@@ -225,7 +225,7 @@
       "url": "https://www.buscape.com.br/celular/celular-xiaomi-poco-c85-256gb-8-gb?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/4C2B3E7F052E378C245171A8D303C930_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.676172+00:00"
+      "updated_at": "2026-12-26T12:05:00.345667+00:00"
     },
     {
       "id": "smartphone_11",
@@ -237,7 +237,7 @@
       "url": "https://www.buscape.com.br/celular/celular-xiaomi-x8-poco-pro-512gb-12-gb?_lc=88&experiencevariant=cro-12-2&searchterm=smartphone",
       "image_url": "https://image.zst.com.br/6ABBB1781BEE7E5985F08CE5C8AFFC91_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:05.676222+00:00"
+      "updated_at": "2026-12-26T12:05:00.345723+00:00"
     },
     {
       "id": "placa-de-video_1",
@@ -249,7 +249,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1492204229&channel=86&index=2&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/0A35DA3FC9573210689CEBFE0F260F51_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230299+00:00"
+      "updated_at": "2026-12-26T12:05:00.641870+00:00"
     },
     {
       "id": "placa-de-video_2",
@@ -261,7 +261,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1561959948&channel=86&index=1&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/01E2E3CFAEA81A9485743D3382DC0AC7_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230367+00:00"
+      "updated_at": "2026-12-26T12:05:00.641954+00:00"
     },
     {
       "id": "placa-de-video_3",
@@ -273,19 +273,19 @@
       "url": "https://www.buscape.com.br/lead?oid=1531696127&channel=86&index=2&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/04A118A6C65DC5F313A6DD5A2FF4E271_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230425+00:00"
+      "updated_at": "2026-12-26T12:05:00.642027+00:00"
     },
     {
       "id": "placa-de-video_4",
       "category": "Placas de Vídeo (GPUs)",
       "category_slug": "placa-de-video",
       "title": "Placa de Video MSI RTX 5060 Shadow 2X OC, 8GB, GDDR7-912-V537-037",
-      "price_str": "R$ 3.999,99",
-      "price": 3999.99,
+      "price_str": "R$ 3.519,99",
+      "price": 3519.99,
       "url": "https://www.buscape.com.br/placa-de-video/placa-de-video-msi-rtx-5060-shadow-2x-oc-8gb-gddr7-912-v537-037?_lc=88&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/2A8C8F01339B72F452FF47FB0F55426A_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:06.230478+00:00"
+      "updated_at": "2026-12-26T12:05:00.642089+00:00"
     },
     {
       "id": "placa-de-video_5",
@@ -297,7 +297,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1563629443&channel=86&index=4&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/1E1BB53459752DFC1B4DD931845EBECB_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230530+00:00"
+      "updated_at": "2026-12-26T12:05:00.642152+00:00"
     },
     {
       "id": "placa-de-video_6",
@@ -309,7 +309,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1561962806&channel=86&index=12&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/20846237B2C3E2FB4905C4566F0E58CE_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230607+00:00"
+      "updated_at": "2026-12-26T12:05:00.642215+00:00"
     },
     {
       "id": "placa-de-video_7",
@@ -321,7 +321,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1583009734&channel=86&index=1&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/E9D54ADF698DCAFC4D90116D534C139D_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230667+00:00"
+      "updated_at": "2026-12-26T12:05:00.642276+00:00"
     },
     {
       "id": "placa-de-video_8",
@@ -333,7 +333,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1506952321&channel=86&index=2&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/4791A0508163A5020705C5E3FEB4C001_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230721+00:00"
+      "updated_at": "2026-12-26T12:05:00.642336+00:00"
     },
     {
       "id": "placa-de-video_9",
@@ -345,7 +345,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1562622708&channel=86&index=3&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/339C7740C3CDA98ED087AE03637871C3_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230772+00:00"
+      "updated_at": "2026-12-26T12:05:00.642394+00:00"
     },
     {
       "id": "placa-de-video_10",
@@ -357,7 +357,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1563152182&channel=86&index=4&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/8DD00D96CD73D44F938A9315B05E7603_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230821+00:00"
+      "updated_at": "2026-12-26T12:05:00.642450+00:00"
     },
     {
       "id": "placa-de-video_11",
@@ -369,7 +369,7 @@
       "url": "https://www.buscape.com.br/placa-de-video/placa-de-video-ati-radeon-rx-550-4-gb-gddr5-128-bits-powercolor-axrx-550-4gbd5-dh?_lc=88&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/0B02928C17A4B4EF986297B4E07287C9_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230871+00:00"
+      "updated_at": "2026-12-26T12:05:00.642517+00:00"
     },
     {
       "id": "placa-de-video_12",
@@ -381,7 +381,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1583067733&channel=86&index=1&experiencevariant=cro-12-2&searchterm=placa-de-video",
       "image_url": "https://image.zst.com.br/E7F6742A345E9840CC23CB6BF10504CF_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.230922+00:00"
+      "updated_at": "2026-12-26T12:05:00.642574+00:00"
     },
     {
       "id": "smart-tv_1",
@@ -393,7 +393,7 @@
       "url": "https://www.buscape.com.br/tv/smart-tv-qled-65-tcl-4k-65p7l?_lc=88&experiencevariant=cro-12-2&searchterm=smart-tv",
       "image_url": "https://image.zst.com.br/F282EAE0BFC84ABCED74017A8DC33A2F_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.855019+00:00"
+      "updated_at": "2026-12-26T12:05:01.414294+00:00"
     },
     {
       "id": "smart-tv_2",
@@ -405,7 +405,7 @@
       "url": "https://www.buscape.com.br/tv/smart-tv-qled-85-tcl-4k-85p8l?_lc=88&experiencevariant=cro-12-2&searchterm=smart-tv",
       "image_url": "https://image.zst.com.br/FAB6EF19B82DB64702E2136157EEBCFE_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:06.855081+00:00"
+      "updated_at": "2026-12-26T12:05:01.414373+00:00"
     },
     {
       "id": "smart-tv_3",
@@ -417,7 +417,7 @@
       "url": "https://www.buscape.com.br/tv/smart-tv-lg-32lb650bpsa?_lc=88&experiencevariant=cro-12-2&searchterm=smart-tv",
       "image_url": "https://image.zst.com.br/2B3D90F148112C34132AB69E2ACFB8AE_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.855135+00:00"
+      "updated_at": "2026-12-26T12:05:01.414442+00:00"
     },
     {
       "id": "smart-tv_4",
@@ -429,7 +429,7 @@
       "url": "https://www.buscape.com.br/tv/smart-tv-98-samsung-4k-u9500h?_lc=88&experiencevariant=cro-12-2&searchterm=smart-tv",
       "image_url": "https://image.zst.com.br/C5650FB441F82E01807833C617F9DF29_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.855186+00:00"
+      "updated_at": "2026-12-26T12:05:01.414502+00:00"
     },
     {
       "id": "smart-tv_5",
@@ -441,22 +441,10 @@
       "url": "https://www.buscape.com.br/tv/smart-tv-nano-cristal-43-lg-4k-50nu850bpsa?_lc=88&experiencevariant=cro-12-2&searchterm=smart-tv",
       "image_url": "https://image.zst.com.br/72072CF50D2B162E412301701342A890_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.855243+00:00"
+      "updated_at": "2026-12-26T12:05:01.414631+00:00"
     },
     {
       "id": "smart-tv_6",
-      "category": "Smart TVs",
-      "category_slug": "smart-tv",
-      "title": "Smart TV LED 32\" Samsung H5000F",
-      "price_str": "R$ 984,00",
-      "price": 984.0,
-      "url": "https://www.buscape.com.br/tv/smart-tv-led-32-samsung-h5000f?_lc=88&experiencevariant=cro-12-2&searchterm=smart-tv",
-      "image_url": "https://image.zst.com.br/8B7DAAAAF9748D99995B6F72A474C876_235_235.jpg",
-      "rating": "",
-      "updated_at": "2026-12-26T03:46:06.855347+00:00"
-    },
-    {
-      "id": "smart-tv_7",
       "category": "Smart TVs",
       "category_slug": "smart-tv",
       "title": "Smart TV LED 32 Philco PTV32G7PR2CGB",
@@ -465,7 +453,19 @@
       "url": "https://www.buscape.com.br/tv/smart-tv-led-32-philco-ptv32g7pr2cgb?_lc=88&experiencevariant=cro-12-2&searchterm=smart-tv",
       "image_url": "https://image.zst.com.br/8F3913FE40C4C10F2EDCF2071E03E868_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:06.855395+00:00"
+      "updated_at": "2026-12-26T12:05:01.414691+00:00"
+    },
+    {
+      "id": "smart-tv_7",
+      "category": "Smart TVs",
+      "category_slug": "smart-tv",
+      "title": "Smart TV LED 32\" Samsung H5000F",
+      "price_str": "R$ 984,00",
+      "price": 984.0,
+      "url": "https://www.buscape.com.br/tv/smart-tv-led-32-samsung-h5000f?_lc=88&experiencevariant=cro-12-2&searchterm=smart-tv",
+      "image_url": "https://image.zst.com.br/8B7DAAAAF9748D99995B6F72A474C876_235_235.jpg",
+      "rating": "",
+      "updated_at": "2026-12-26T12:05:01.414749+00:00"
     },
     {
       "id": "smart-tv_8",
@@ -477,7 +477,7 @@
       "url": "https://www.buscape.com.br/tv/smart-tv-oled-48-samsung-4k-s85h?_lc=88&experiencevariant=cro-12-2&searchterm=smart-tv",
       "image_url": "https://image.zst.com.br/A37E5063B1F47C7DCD413ADA746935A1_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:06.855446+00:00"
+      "updated_at": "2026-12-26T12:05:01.414813+00:00"
     },
     {
       "id": "smart-tv_9",
@@ -489,7 +489,7 @@
       "url": "https://www.buscape.com.br/tv/smart-tv-43-lg-4k-43nu850bpsa?_lc=88&experiencevariant=cro-12-2&searchterm=smart-tv",
       "image_url": "https://image.zst.com.br/F89ADB71B737A7A59F2176B3D9C34D72_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:06.855496+00:00"
+      "updated_at": "2026-12-26T12:05:01.414874+00:00"
     },
     {
       "id": "monitor-gamer_1",
@@ -501,7 +501,7 @@
       "url": "https://www.buscape.com.br/monitor/monitor-gamer-alienware-32-4k-qd-oled-aw3225qf-monitor-gamer-alienware-32-4k-qd-oled-aw3225qf?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
       "image_url": "https://image.zst.com.br/02D61688959D08F152740A68BC13A2D9_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:07.571747+00:00"
+      "updated_at": "2026-12-26T12:05:02.181748+00:00"
     },
     {
       "id": "monitor-gamer_2",
@@ -513,7 +513,7 @@
       "url": "https://www.buscape.com.br/monitor/monitor-gamer-qhd-27-antirreflexo-asus-qhd-xg27acs?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
       "image_url": "https://image.zst.com.br/4101C8EA2B0A5569F9DD5EEB7765B348_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:07.571826+00:00"
+      "updated_at": "2026-12-26T12:05:02.181840+00:00"
     },
     {
       "id": "monitor-gamer_3",
@@ -525,7 +525,7 @@
       "url": "https://www.buscape.com.br/monitor/monitor-led-24-hq-full-hd-24hq-gamer?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
       "image_url": "https://image.zst.com.br/4E082CD2F78D6255049D2F8963280F61_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:07.571885+00:00"
+      "updated_at": "2026-12-26T12:05:02.181908+00:00"
     },
     {
       "id": "monitor-gamer_4",
@@ -537,7 +537,7 @@
       "url": "https://www.buscape.com.br/monitor/monitor-gamer-va-34-antirreflexo-asus-wqhd-vg34wqml5a?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
       "image_url": "https://image.zst.com.br/A816CFC113820962D7EA96A0327F611B_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:07.571947+00:00"
+      "updated_at": "2026-12-26T12:05:02.181984+00:00"
     },
     {
       "id": "monitor-gamer_5",
@@ -549,7 +549,7 @@
       "url": "https://www.buscape.com.br/monitor/monitor-gamer-ips-27-antirreflexo-lg-full-hd-27g411b?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
       "image_url": "https://image.zst.com.br/6938B9A0750285A8ADF9D8CEB67BEA94_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:07.572065+00:00"
+      "updated_at": "2026-12-26T12:05:02.182121+00:00"
     },
     {
       "id": "monitor-gamer_6",
@@ -561,7 +561,7 @@
       "url": "https://www.buscape.com.br/monitor/monitor-gamer-lg-ips-27-antirreflexo-full-hd-27ms500?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
       "image_url": "https://image.zst.com.br/6CA730E56F862585A160A73EFA093C4C_235_235.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:07.572119+00:00"
+      "updated_at": "2026-12-26T12:05:02.182185+00:00"
     },
     {
       "id": "monitor-gamer_7",
@@ -571,9 +571,9 @@
       "price_str": "R$ 733,95",
       "price": 733.95,
       "url": "https://www.buscape.com.br/monitor/monitor-gamer-ips-27-aoc-full-hd-27b35h?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
-      "image_url": "https://image.zst.com.br/792442CE1F364CEFDC8A335C3FCFE600_235_235.jpg",
+      "image_url": "https://image.zst.com.br/811FABCF3C19FEB12C0C82D31127E453_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:07.572171+00:00"
+      "updated_at": "2026-12-26T12:05:02.182247+00:00"
     },
     {
       "id": "monitor-gamer_8",
@@ -585,22 +585,10 @@
       "url": "https://www.buscape.com.br/monitor/monitor-gamer-acer-23-8-antirreflexo-full-hd-kg241y?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
       "image_url": "https://image.zst.com.br/3BFEC9746748C4B6A406344D5846AD77_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:07.572221+00:00"
+      "updated_at": "2026-12-26T12:05:02.182304+00:00"
     },
     {
       "id": "monitor-gamer_9",
-      "category": "Monitores Gamer",
-      "category_slug": "monitor-gamer",
-      "title": "Monitor Gamer VA 34 \" Curva HQ WQHD HQ34C16",
-      "price_str": "R$ 1.429,00",
-      "price": 1429.0,
-      "url": "https://www.buscape.com.br/monitor/monitor-gamer-va-34-curva-hq-wqhd-hq34c16?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
-      "image_url": "https://image.zst.com.br/222918828AE08705434A31F2271626D7_235_235.jpg",
-      "rating": "",
-      "updated_at": "2026-12-26T03:46:07.572269+00:00"
-    },
-    {
-      "id": "monitor-gamer_10",
       "category": "Monitores Gamer",
       "category_slug": "monitor-gamer",
       "title": "Monitor Gamer VA 21,5 \" AOC Full HD 22B35HM2",
@@ -609,7 +597,19 @@
       "url": "https://www.buscape.com.br/monitor/monitor-gamer-va-21-5-aoc-full-hd-22b35hm2?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
       "image_url": "https://image.zst.com.br/77B8884E78208E74BCB2D3647FB902EC_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:07.572321+00:00"
+      "updated_at": "2026-12-26T12:05:02.182364+00:00"
+    },
+    {
+      "id": "monitor-gamer_10",
+      "category": "Monitores Gamer",
+      "category_slug": "monitor-gamer",
+      "title": "Monitor Gamer VA 34 \" Curva HQ WQHD HQ34C16",
+      "price_str": "R$ 1.429,00",
+      "price": 1429.0,
+      "url": "https://www.buscape.com.br/monitor/monitor-gamer-va-34-curva-hq-wqhd-hq34c16?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
+      "image_url": "https://image.zst.com.br/222918828AE08705434A31F2271626D7_235_235.jpg",
+      "rating": "",
+      "updated_at": "2026-12-26T12:05:02.182424+00:00"
     },
     {
       "id": "monitor-gamer_11",
@@ -621,7 +621,7 @@
       "url": "https://www.buscape.com.br/monitor/monitor-gamer-ips-24-aoc-full-hd-24g42he?_lc=88&experiencevariant=cro-12-2&searchterm=monitor-gamer",
       "image_url": "https://image.zst.com.br/973EF9E8255099CDA73B9695C0F27D96_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:07.572374+00:00"
+      "updated_at": "2026-12-26T12:05:02.182481+00:00"
     },
     {
       "id": "console-de-video-game_1",
@@ -633,7 +633,7 @@
       "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k?_lc=88&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/D5CD8DD4A1A704B1CC4284D5C56968EA_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:08.237176+00:00"
+      "updated_at": "2026-12-26T12:05:03.236293+00:00"
     },
     {
       "id": "console-de-video-game_2",
@@ -645,7 +645,7 @@
       "url": "https://www.buscape.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7?_lc=88&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/BDC06C552FF04EADDEAE478F5F5C225E_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:08.237242+00:00"
+      "updated_at": "2026-12-26T12:05:03.236383+00:00"
     },
     {
       "id": "console-de-video-game_3",
@@ -657,7 +657,7 @@
       "url": "https://www.buscape.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo?_lc=88&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/D41CFF444B245CB1EBC1408EF4B49ECE_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:08.237359+00:00"
+      "updated_at": "2026-12-26T12:05:03.236522+00:00"
     },
     {
       "id": "console-de-video-game_4",
@@ -669,7 +669,7 @@
       "url": "https://www.buscape.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k?_lc=88&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/FF8178D8AF29BB183D0609F03FE97ED7_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:08.237409+00:00"
+      "updated_at": "2026-12-26T12:05:03.236580+00:00"
     },
     {
       "id": "console-de-video-game_5",
@@ -681,7 +681,7 @@
       "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-1tb-sony-4k-hdr?_lc=88&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/2C0DB53BF5B39A89341158CDB4D78C3D_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:08.237460+00:00"
+      "updated_at": "2026-12-26T12:05:03.236638+00:00"
     },
     {
       "id": "console-de-video-game_6",
@@ -693,7 +693,7 @@
       "url": "https://www.buscape.com.br/console-de-video-game/console-portatil-switch-com-joy-con-nintendo-64gb?_lc=88&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/F1A0D16BBC3859823E1CE48D9F50A098_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:08.237509+00:00"
+      "updated_at": "2026-12-26T12:05:03.236697+00:00"
     },
     {
       "id": "console-de-video-game_7",
@@ -705,7 +705,7 @@
       "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony?_lc=88&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/395A032FAEE3769F1C9CABA4F16983C7_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:08.237556+00:00"
+      "updated_at": "2026-12-26T12:05:03.236754+00:00"
     },
     {
       "id": "console-de-video-game_8",
@@ -717,7 +717,7 @@
       "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k?_lc=88&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/20D469F740204695F01103C98C23C3C5_235_235.jpg",
       "rating": "",
-      "updated_at": "2026-12-26T03:46:08.237626+00:00"
+      "updated_at": "2026-12-26T12:05:03.236809+00:00"
     },
     {
       "id": "console-de-video-game_9",
@@ -729,7 +729,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1523982356&channel=86&index=4&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/3BFC0E2891E8BECDB6EA40D7EE4E72DD_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:08.237683+00:00"
+      "updated_at": "2026-12-26T12:05:03.236863+00:00"
     },
     {
       "id": "console-de-video-game_10",
@@ -741,7 +741,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1582421817&channel=86&index=19&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/0AD3F6ADDFE4F0CABF1C305EF147BC46_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:08.237745+00:00"
+      "updated_at": "2026-12-26T12:05:03.236915+00:00"
     },
     {
       "id": "console-de-video-game_11",
@@ -753,7 +753,7 @@
       "url": "https://www.buscape.com.br/lead?oid=1580103956&channel=86&index=1&experiencevariant=cro-12-2&searchterm=console-de-video-game",
       "image_url": "https://image.zst.com.br/FB6E9BB34B0289A1E51CE0AC0E14A9C0_375_375.jpg",
       "rating": null,
-      "updated_at": "2026-12-26T03:46:08.237806+00:00"
+      "updated_at": "2026-12-26T12:05:03.236987+00:00"
     }
   ]
 }
